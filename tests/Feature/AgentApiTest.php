@@ -34,7 +34,7 @@ class AgentApiTest extends TestCase
         $this->withToken($created['token'])->getJson('/api/me')->assertOk()
             ->assertJsonPath('is_agent', true)->assertJsonPath('auth', 'token')
             ->assertJsonPath('token.abilities', ['records:read', 'records:write'])
-            ->assertJsonPath('abilities.approve', true)->assertJsonPath('abilities.manage_users', false)
+            ->assertJsonPath('abilities.approve', false)->assertJsonPath('abilities.manage_users', false)
             ->assertJsonPath('agent_delete_window_minutes', 10);
     }
 

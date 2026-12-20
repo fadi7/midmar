@@ -38,7 +38,7 @@ abstract class TestCase extends BaseTestCase
     {
         $agent ??= User::factory()->roles($roles)->create(['is_agent' => true]);
 
-        return $agent->createToken('مساعد الأرشفة', $abilities ?? config('archive.default_token_abilities'))->plainTextToken;
+        return $agent->createToken('مساعد الأرشفة', $abilities ?? ['records:read', 'records:write', 'records:approve'])->plainTextToken;
     }
 
     /** The Sanctum guard keeps the user it resolved; start from fresh guards when switching users. */

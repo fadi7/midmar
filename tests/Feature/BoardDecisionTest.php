@@ -19,9 +19,9 @@ class BoardDecisionTest extends TestCase
         DB::table('executive_board_members')->delete();
     }
 
-    public function test_the_current_board_is_added_by_default(): void
+    public function test_no_board_members_are_seeded_by_default(): void
     {
-        $this->assertSame(['عضو مثال 3', 'عضو مثال 4', 'عضو مثال 5', 'عضو مثال 6', 'عضو مثال 7'], $this->defaultBoard);
+        $this->assertSame([], $this->defaultBoard);
     }
 
     public function test_a_decision_goes_from_draft_to_approval_to_votes_to_issue(): void

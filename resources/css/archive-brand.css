@@ -1,0 +1,18 @@
+/* Arab Cycling Federation identity from the official site's home_ar2.html. */
+:root {
+  --acf-navy: #0a2559;
+  --acf-royal: #1b72cc;
+  --acf-red: #e30f20;
+  --acf-sky: #8fbdf2;
+  --acf-white: #ffffff;
+  --acf-surface: #f5f8fc;
+  --acf-highlight: #eef5fd;
+  --acf-table-row: #f5f9fe;
+  --acf-border: #d5e1f2;
+  --acf-text-muted: #45546b;
+  --acf-font-family: "Readex Pro", system-ui, sans-serif;
+  --acf-line-height: 1.7;
+  --acf-radius-small: 14px;
+  --acf-radius-medium: 18px;
+  --acf-radius-large: 24px;
+}

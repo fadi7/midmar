@@ -1,0 +1,18 @@
+{
+    "Unauthenticated.": "انتهت الجلسة أو لم تسجل الدخول. سجل الدخول من جديد.",
+    "This action is unauthorized.": "ليست لديك صلاحية لهذا الإجراء.",
+    "CSRF token mismatch.": "انتهت صلاحية الصفحة. حدث الصفحة وأعد المحاولة.",
+    "Too Many Attempts.": "محاولات كثيرة. انتظر قليلًا ثم أعد المحاولة.",
+    "Too Many Requests": "طلبات كثيرة. انتظر قليلًا ثم أعد المحاولة.",
+    "Not Found": "العنصر المطلوب غير موجود.",
+    "Server Error": "حدث خطأ في الخادم. أعد المحاولة لاحقًا.",
+    "Forbidden": "ليست لديك صلاحية لهذا الإجراء.",
+    "Unauthorized": "لم تسجل الدخول.",
+    "Page Expired": "انتهت صلاحية الصفحة. حدث الصفحة وأعد المحاولة.",
+    "Service Unavailable": "الخدمة غير متاحة حاليًا.",
+    "Method Not Allowed": "الطلب غير مسموح.",
+    "Payload Too Large": "حجم الملف أو الطلب أكبر من المسموح.",
+    "The given data was invalid.": "البيانات المدخلة غير صالحة.",
+    "(and :count more error)": "(وخطأ آخر)",
+    "(and :count more errors)": "(و:count أخطاء أخرى)"
+}
